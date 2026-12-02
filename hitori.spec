@@ -4,13 +4,13 @@
 
 Name:		hitori
 Version:	44.0
-Release:	6
+Release:	7
 Summary:	Logic puzzle game for GNOME
 
 Group:		Games/Puzzles
 # The executable is licensed under GPLv3+, while the user manual is CC-BY-SA.
 License:	GPLv3+ and CC-BY-SA
-URL:		https://wiki.gnome.org/Hitori
+URL:		https://wiki.gnome.org/Apps/Hitori
 Source0:	https://download.gnome.org/sources/%{name}/%{url_ver}/%{name}-%{version}.tar.xz
 
 BuildRequires:	gettext-devel
